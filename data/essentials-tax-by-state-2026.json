@@ -1,0 +1,706 @@
+{
+  "household": {
+    "description": "a household with average grocery and medicine spending, one child in diapers and one person buying period products",
+    "yearlySpendingUsd": {
+      "groceries": 6491.52,
+      "diapers": 960,
+      "period": 202.68,
+      "otc": 129
+    }
+  },
+  "ratesAsOf": "November 24, 2026",
+  "localRatesAsOf": "January 1, 2026",
+  "page": "https://www.receiptmakercompany.com/tools/essentials-tax-by-state",
+  "credit": "“Sales Tax on Groceries, Diapers and Period Products by State, 2026” by Receipt Maker Company, https://www.receiptmakercompany.com/tools/essentials-tax-by-state, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "states": [
+    {
+      "rank": 1,
+      "tied": false,
+      "name": "Alabama",
+      "abbreviation": "AL",
+      "taxPerYearUsd": 559.96,
+      "ratesPct": {
+        "groceries": 7.46,
+        "diapers": 5.46,
+        "period": 5.46,
+        "otc": 9.46
+      }
+    },
+    {
+      "rank": 2,
+      "tied": false,
+      "name": "Tennessee",
+      "abbreviation": "TN",
+      "taxPerYearUsd": 553.23,
+      "ratesPct": {
+        "groceries": 6.61,
+        "diapers": 9.61,
+        "period": 9.61,
+        "otc": 9.61
+      }
+    },
+    {
+      "rank": 3,
+      "tied": false,
+      "name": "South Dakota",
+      "abbreviation": "SD",
+      "taxPerYearUsd": 475.55,
+      "ratesPct": {
+        "groceries": 6.11,
+        "diapers": 6.11,
+        "period": 6.11,
+        "otc": 6.11
+      }
+    },
+    {
+      "rank": 4,
+      "tied": false,
+      "name": "Idaho",
+      "abbreviation": "ID",
+      "taxPerYearUsd": 466.99,
+      "ratesPct": {
+        "groceries": 6,
+        "diapers": 6,
+        "period": 6,
+        "otc": 6
+      }
+    },
+    {
+      "rank": 5,
+      "tied": false,
+      "name": "Mississippi",
+      "abbreviation": "MS",
+      "taxPerYearUsd": 427.91,
+      "ratesPct": {
+        "groceries": 5,
+        "diapers": 8,
+        "period": 8,
+        "otc": 8
+      }
+    },
+    {
+      "rank": 6,
+      "tied": false,
+      "name": "Oklahoma",
+      "abbreviation": "OK",
+      "taxPerYearUsd": 413.04,
+      "ratesPct": {
+        "groceries": 4.56,
+        "diapers": 9.06,
+        "period": 9.06,
+        "otc": 9.06
+      }
+    },
+    {
+      "rank": 7,
+      "tied": false,
+      "name": "Missouri",
+      "abbreviation": "MO",
+      "taxPerYearUsd": 364.35,
+      "ratesPct": {
+        "groceries": 5.445,
+        "diapers": 0,
+        "period": 0,
+        "otc": 8.445
+      }
+    },
+    {
+      "rank": 8,
+      "tied": false,
+      "name": "Hawaii",
+      "abbreviation": "HI",
+      "taxPerYearUsd": 350.25,
+      "ratesPct": {
+        "groceries": 4.5,
+        "diapers": 4.5,
+        "period": 4.5,
+        "otc": 4.5
+      }
+    },
+    {
+      "rank": 9,
+      "tied": false,
+      "name": "Georgia",
+      "abbreviation": "GA",
+      "taxPerYearUsd": 323.29,
+      "ratesPct": {
+        "groceries": 3.49,
+        "diapers": 7.49,
+        "period": 7.49,
+        "otc": 7.49
+      }
+    },
+    {
+      "rank": 10,
+      "tied": false,
+      "name": "Arkansas",
+      "abbreviation": "AR",
+      "taxPerYearUsd": 314.34,
+      "ratesPct": {
+        "groceries": 2.96,
+        "diapers": 9.46,
+        "period": 9.46,
+        "otc": 9.46
+      }
+    },
+    {
+      "rank": 11,
+      "tied": false,
+      "name": "Louisiana",
+      "abbreviation": "LA",
+      "taxPerYearUsd": 305.16,
+      "ratesPct": {
+        "groceries": 4.5,
+        "diapers": 0,
+        "period": 0,
+        "otc": 10.11
+      }
+    },
+    {
+      "rank": 12,
+      "tied": false,
+      "name": "Utah",
+      "abbreviation": "UT",
+      "taxPerYearUsd": 290.59,
+      "ratesPct": {
+        "groceries": 3,
+        "diapers": 7.42,
+        "period": 7.42,
+        "otc": 7.42
+      }
+    },
+    {
+      "rank": 13,
+      "tied": false,
+      "name": "Kansas",
+      "abbreviation": "KS",
+      "taxPerYearUsd": 254.4,
+      "ratesPct": {
+        "groceries": 2.19,
+        "diapers": 8.69,
+        "period": 8.69,
+        "otc": 8.69
+      }
+    },
+    {
+      "rank": 14,
+      "tied": false,
+      "name": "North Carolina",
+      "abbreviation": "NC",
+      "taxPerYearUsd": 220.25,
+      "ratesPct": {
+        "groceries": 2,
+        "diapers": 7,
+        "period": 7,
+        "otc": 7
+      }
+    },
+    {
+      "rank": 15,
+      "tied": false,
+      "name": "South Carolina",
+      "abbreviation": "SC",
+      "taxPerYearUsd": 211.39,
+      "ratesPct": {
+        "groceries": 2,
+        "diapers": 7.49,
+        "period": 0,
+        "otc": 7.49
+      }
+    },
+    {
+      "rank": 16,
+      "tied": false,
+      "name": "Illinois",
+      "abbreviation": "IL",
+      "taxPerYearUsd": 186.62,
+      "ratesPct": {
+        "groceries": 1.5,
+        "diapers": 8.96,
+        "period": 0,
+        "otc": 2.5
+      }
+    },
+    {
+      "rank": 17,
+      "tied": false,
+      "name": "Arizona",
+      "abbreviation": "AZ",
+      "taxPerYearUsd": 110.05,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 8.52,
+        "period": 8.52,
+        "otc": 8.52
+      }
+    },
+    {
+      "rank": 18,
+      "tied": false,
+      "name": "Washington",
+      "abbreviation": "WA",
+      "taxPerYearUsd": 103.57,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 9.51,
+        "period": 0,
+        "otc": 9.51
+      }
+    },
+    {
+      "rank": 19,
+      "tied": false,
+      "name": "West Virginia",
+      "abbreviation": "WV",
+      "taxPerYearUsd": 85.12,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 6.59,
+        "period": 6.59,
+        "otc": 6.59
+      }
+    },
+    {
+      "rank": 20,
+      "tied": false,
+      "name": "New Mexico",
+      "abbreviation": "NM",
+      "taxPerYearUsd": 83.47,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 7.665,
+        "period": 0,
+        "otc": 7.665
+      }
+    },
+    {
+      "rank": 21,
+      "tied": false,
+      "name": "Kentucky",
+      "abbreviation": "KY",
+      "taxPerYearUsd": 77.5,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 6,
+        "period": 6,
+        "otc": 6
+      }
+    },
+    {
+      "rank": 22,
+      "tied": false,
+      "name": "Virginia",
+      "abbreviation": "VA",
+      "taxPerYearUsd": 76.55,
+      "ratesPct": {
+        "groceries": 1,
+        "diapers": 1,
+        "period": 1,
+        "otc": 0
+      }
+    },
+    {
+      "rank": 23,
+      "tied": false,
+      "name": "Nebraska",
+      "abbreviation": "NE",
+      "taxPerYearUsd": 76.01,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 6.98,
+        "period": 0,
+        "otc": 6.98
+      }
+    },
+    {
+      "rank": 24,
+      "tied": false,
+      "name": "Wisconsin",
+      "abbreviation": "WI",
+      "taxPerYearUsd": 73.88,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 5.72,
+        "period": 5.72,
+        "otc": 5.72
+      }
+    },
+    {
+      "rank": 25,
+      "tied": false,
+      "name": "Wyoming",
+      "abbreviation": "WY",
+      "taxPerYearUsd": 71.82,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 5.56,
+        "period": 5.56,
+        "otc": 5.56
+      }
+    },
+    {
+      "rank": 26,
+      "tied": false,
+      "name": "Michigan",
+      "abbreviation": "MI",
+      "taxPerYearUsd": 65.34,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 6,
+        "period": 0,
+        "otc": 6
+      }
+    },
+    {
+      "rank": 27,
+      "tied": false,
+      "name": "Maine",
+      "abbreviation": "ME",
+      "taxPerYearUsd": 59.9,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 5.5,
+        "period": 0,
+        "otc": 5.5
+      }
+    },
+    {
+      "rank": 28,
+      "tied": false,
+      "name": "North Dakota",
+      "abbreviation": "ND",
+      "taxPerYearUsd": 23.52,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 7.09,
+        "otc": 7.09
+      }
+    },
+    {
+      "rank": 29,
+      "tied": false,
+      "name": "Indiana",
+      "abbreviation": "IN",
+      "taxPerYearUsd": 23.22,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 7,
+        "otc": 7
+      }
+    },
+    {
+      "rank": 30,
+      "tied": false,
+      "name": "California",
+      "abbreviation": "CA",
+      "taxPerYearUsd": 11.6,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 0,
+        "otc": 8.99
+      }
+    },
+    {
+      "rank": 31,
+      "tied": false,
+      "name": "Nevada",
+      "abbreviation": "NV",
+      "taxPerYearUsd": 10.63,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 0,
+        "otc": 8.24
+      }
+    },
+    {
+      "rank": 32,
+      "tied": false,
+      "name": "Colorado",
+      "abbreviation": "CO",
+      "taxPerYearUsd": 10.18,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 0,
+        "otc": 7.89
+      }
+    },
+    {
+      "rank": 33,
+      "tied": false,
+      "name": "Ohio",
+      "abbreviation": "OH",
+      "taxPerYearUsd": 9.4,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 0,
+        "otc": 7.29
+      }
+    },
+    {
+      "rank": 34,
+      "tied": false,
+      "name": "Rhode Island",
+      "abbreviation": "RI",
+      "taxPerYearUsd": 9.03,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 0,
+        "otc": 7
+      }
+    },
+    {
+      "rank": 35,
+      "tied": false,
+      "name": "Iowa",
+      "abbreviation": "IA",
+      "taxPerYearUsd": 8.95,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 0,
+        "otc": 6.94
+      }
+    },
+    {
+      "rank": 36,
+      "tied": false,
+      "name": "Massachusetts",
+      "abbreviation": "MA",
+      "taxPerYearUsd": 8.06,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 0,
+        "otc": 6.25
+      }
+    },
+    {
+      "rank": 37,
+      "tied": true,
+      "name": "Alaska",
+      "abbreviation": "AK",
+      "taxPerYearUsd": 0,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 0,
+        "otc": 0
+      }
+    },
+    {
+      "rank": 37,
+      "tied": true,
+      "name": "Connecticut",
+      "abbreviation": "CT",
+      "taxPerYearUsd": 0,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 0,
+        "otc": 0
+      }
+    },
+    {
+      "rank": 37,
+      "tied": true,
+      "name": "Delaware",
+      "abbreviation": "DE",
+      "taxPerYearUsd": 0,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 0,
+        "otc": 0
+      }
+    },
+    {
+      "rank": 37,
+      "tied": true,
+      "name": "District of Columbia",
+      "abbreviation": "DC",
+      "taxPerYearUsd": 0,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 0,
+        "otc": 0
+      }
+    },
+    {
+      "rank": 37,
+      "tied": true,
+      "name": "Florida",
+      "abbreviation": "FL",
+      "taxPerYearUsd": 0,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 0,
+        "otc": 0
+      }
+    },
+    {
+      "rank": 37,
+      "tied": true,
+      "name": "Maryland",
+      "abbreviation": "MD",
+      "taxPerYearUsd": 0,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 0,
+        "otc": 0
+      }
+    },
+    {
+      "rank": 37,
+      "tied": true,
+      "name": "Minnesota",
+      "abbreviation": "MN",
+      "taxPerYearUsd": 0,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 0,
+        "otc": 0
+      }
+    },
+    {
+      "rank": 37,
+      "tied": true,
+      "name": "Montana",
+      "abbreviation": "MT",
+      "taxPerYearUsd": 0,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 0,
+        "otc": 0
+      }
+    },
+    {
+      "rank": 37,
+      "tied": true,
+      "name": "New Hampshire",
+      "abbreviation": "NH",
+      "taxPerYearUsd": 0,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 0,
+        "otc": 0
+      }
+    },
+    {
+      "rank": 37,
+      "tied": true,
+      "name": "New Jersey",
+      "abbreviation": "NJ",
+      "taxPerYearUsd": 0,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 0,
+        "otc": 0
+      }
+    },
+    {
+      "rank": 37,
+      "tied": true,
+      "name": "New York",
+      "abbreviation": "NY",
+      "taxPerYearUsd": 0,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 0,
+        "otc": 0
+      }
+    },
+    {
+      "rank": 37,
+      "tied": true,
+      "name": "Oregon",
+      "abbreviation": "OR",
+      "taxPerYearUsd": 0,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 0,
+        "otc": 0
+      }
+    },
+    {
+      "rank": 37,
+      "tied": true,
+      "name": "Pennsylvania",
+      "abbreviation": "PA",
+      "taxPerYearUsd": 0,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 0,
+        "otc": 0
+      }
+    },
+    {
+      "rank": 37,
+      "tied": true,
+      "name": "Texas",
+      "abbreviation": "TX",
+      "taxPerYearUsd": 0,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 0,
+        "otc": 0
+      }
+    },
+    {
+      "rank": 37,
+      "tied": true,
+      "name": "Vermont",
+      "abbreviation": "VT",
+      "taxPerYearUsd": 0,
+      "ratesPct": {
+        "groceries": 0,
+        "diapers": 0,
+        "period": 0,
+        "otc": 0
+      }
+    }
+  ],
+  "notes": [
+    "Local rates differ from town to town; we use the Tax Foundation’s average local rate for each state, or the largest city’s rate where a local tax only applies to some items. States also define these items differently. Candy and soft drinks are often taxed even where groceries aren’t, and some exemptions cover only children’s diapers.",
+    "We don’t include income tax credits (Hawaii and Idaho), temporary holidays, or items a state defines differently from these four."
+  ],
+  "sources": [
+    {
+      "label": "Tax Foundation, “State and Local Sales Tax Rates, 2026”",
+      "url": "https://taxfoundation.org/data/all/state/sales-tax-rates/"
+    },
+    {
+      "label": "U.S. Bureau of Labor Statistics, Consumer Expenditure Surveys, 2025, Table 2500",
+      "url": "https://www.bls.gov/cex/tables/calendar-year/mean/cu-all-detail-2025.xlsx"
+    },
+    {
+      "label": "National Diaper Bank Network, “What is diaper need?” (June 2024)",
+      "url": "https://nationaldiaperbanknetwork.org/wp-content/uploads/NDBN_DiaperNeed_Overview_June_2024-.docx.pdf"
+    },
+    {
+      "label": "Massengale, Bowman, Comer and Van Ness, “Breaking the period product insecurity cycle,” Women’s Health, 2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11273700/"
+    }
+  ]
+}
