@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this data, please credit it as below."
+type: dataset
+title: "Phone Bill, Essentials and Alcohol Taxes by U.S. State"
+abstract: "Taxes on cell phone bills, everyday essentials and alcohol in all 50 U.S. states and DC, as CSV and JSON with sources and rates-as-of dates."
+authors:
+  - name: "Receipt Maker Company"
+    city: London
+    country: GB
+    email: support@receiptmakercompany.com
+    website: "https://www.receiptmakercompany.com/"
+license: CC-BY-4.0
+url: "https://www.receiptmakercompany.com/"
+repository: "https://github.com/receiptmakercompany/state-tax-data"
+keywords:
+  - sales tax
+  - excise tax
+  - alcohol tax
+  - state taxes
+  - United States

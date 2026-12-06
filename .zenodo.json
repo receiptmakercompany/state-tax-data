@@ -1,0 +1,21 @@
+{
+  "upload_type": "dataset",
+  "title": "Phone Bill, Essentials and Alcohol Taxes by U.S. State",
+  "creators": [{ "name": "Receipt Maker Company" }],
+  "description": "<p>Taxes on cell phone bills, everyday essentials and alcohol in all 50 U.S. states and DC, from Receipt Maker Company. Each table is a CSV and a JSON file with its sources, notes and rates-as-of date, copied from the downloads at https://www.receiptmakercompany.com/developers.</p><p>Phone bill taxes cover state and local taxes and fees on a typical line, plus the federal Universal Service Fund charge. Essentials cover each state's sales tax rule for groceries, diapers, period products and over-the-counter medicine, with a state source for every rule. Alcohol taxes count the federal and state excise taxes in the shelf price and the taxes added at checkout on beer, wine and spirits.</p><p>Credit Receipt Maker Company with a link to the tool page the figures come from. Every CSV row and JSON file carries a credit line you can use as it is.</p>",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "sales tax",
+    "excise tax",
+    "alcohol tax",
+    "telecommunications tax",
+    "grocery tax",
+    "state taxes",
+    "United States"
+  ],
+  "related_identifiers": [
+    { "identifier": "https://www.receiptmakercompany.com/", "relation": "isSupplementTo", "resource_type": "other" }
+  ]
+}
