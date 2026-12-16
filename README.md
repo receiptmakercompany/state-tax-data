@@ -21,7 +21,7 @@ Every CSV row ends with a `rates_as_of` column and a `credit` column, so each ro
 
 [Phone Bill Taxes by State, 2026](https://www.receiptmakercompany.com/tools/phone-bill-taxes-by-state) gives the state and local taxes and fees on a cell phone bill in every state and DC, plus the federal Universal Service Fund charge. Dollar figures are for one line on a typical $33.14 plan.
 
-State and local rates come from the Tax Foundation's yearly wireless tax report, as of July 2026. The federal charge uses the FCC's contribution factor for October to December 2026. DC is included but not ranked, as in the report. Its rate would place it 30th.
+State and local rates come from the Tax Foundation's yearly wireless tax report, as of July 2026. The federal charge uses the FCC's contribution factor for January to March 2027. DC is included but not ranked, as in the report. Its rate would place it 30th.
 
 Local taxes differ from city to city, and the report uses the average of two cities in each state. Flat fees count for more on a cheap line than on an expensive one. Some of your plan may be internet access, which states can’t tax. And carriers often add their own fees, which aren’t taxes and aren’t counted here.
 
@@ -31,7 +31,7 @@ Sources:
 
 - [Tax Foundation, “Taxes on Wireless Services: Cell Phone Tax Rates by State, 2026”](https://taxfoundation.org/data/all/state/wireless-taxes-cell-phone-tax-rates-by-state-2026/)
 - [Tax Foundation, 2026 wireless report data download](https://taxfoundation.org/wp-content/uploads/2026/09/2026_Wireless_Report_data.xlsx)
-- [FCC Public Notice DA 26-946, Proposed Fourth Quarter 2026 Universal Service Contribution Factor](https://docs.fcc.gov/public/attachments/DA-26-946A1.pdf)
+- [FCC Public Notice DA 26-1253, Proposed First Quarter 2027 Universal Service Contribution Factor](https://docs.fcc.gov/public/attachments/DA-26-1253A1.pdf)
 
 ## Sales tax on essentials by state
 

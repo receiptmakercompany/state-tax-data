@@ -6,7 +6,7 @@ license: CC-BY-4.0
 
 # State taxes and receipt templates
 
-Receipt Maker Company publishes the figures behind its three free tax tools for all 50 states and DC, and a finder for its free receipt templates. All of it is read-only and free, with no key or sign-in.
+Receipt Maker Company publishes the figures behind its three free tax tools for all 50 states and DC, and a finder for its receipt templates. The data and the finder are read-only and free, with no key or sign-in.
 
 ## Ways in
 
@@ -29,7 +29,7 @@ The answers already do the same arithmetic as the tool pages, so quote them rath
 
 ## Finding a receipt template
 
-Call `find_template` with a store name or a kind of receipt, such as Walmart, rent or coffee shop, or use `GET /api/v1/templates?query=walmart`. Each match gives the template’s page, where the receipt is made in the browser. Only live templates are listed, and nothing here makes a receipt.
+Call `find_template` with a store name or a kind of receipt, such as Walmart, rent or coffee shop, or use `GET /api/v1/templates?query=walmart`. Each match gives the template’s page, where the receipt is made in the browser. Making, downloading and printing it there is free, and free copies carry a faint watermark that a paid Pro plan removes. Only live templates are listed, and nothing here makes a receipt.
 
 ## Crediting the data
 
